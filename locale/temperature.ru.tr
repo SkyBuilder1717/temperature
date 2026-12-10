@@ -1,0 +1,33 @@
+# textdomain: temperature
+
+# CDB
+Temperature=Температура
+Adds the temperature mechanic to your world=Добавляет механику температуры в ваш мир
+
+# Items
+Leather helmet=Кожаный шлем
+Leather chestplate=Кожаный нагрудник
+Leather leggings=Кожаные поножи
+Leather boots=Кожаные ботинки
+Ice helmet=Ледяной шлем
+Ice chestplate=Ледяной нагрудник
+Ice leggings=Ледяные поножи
+Ice boots=Ледяные ботинки
+# Items (MCL)
+Warm helmet=Тёплый шлем
+Warm chestplate=Тёплый нагрудник
+Warm leggings=Тёплые поножи
+Warm boots=Тёплые ботинки
+
+# HUD
+Temperature: @1=Температура: @1
+Your temperature: @1=Ваша температура: @1
+
+# Descriptions
+Reflects the attack of cold or sun.=Отражает атаку холода и солнца.
+<value>=<температура>
+Sets your temperature.=Устанавливает вам температуру.
+
+# Messages
+Temperature of @1 now is @2.=Температура игрока @1 теперь @2.
+Your temperature now is @1.=Ваша температура теперь @1.

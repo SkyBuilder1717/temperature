@@ -1,0 +1,33 @@
+# textdomain: temperature
+
+# CDB
+Temperature=
+Adds the temperature mechanic to your world=
+
+# Items
+Leather helmet=
+Leather chestplate=
+Leather leggings=
+Leather boots=
+Ice helmet=
+Ice chestplate=
+Ice leggings=
+Ice boots=
+# Items (MCL)
+Warm helmet=
+Warm chestplate=
+Warm leggings=
+Warm boots=
+
+# HUD
+Temperature: @1=
+Your temperature: @1=
+
+# Descriptions
+Reflects the attack of cold or sun.=
+<value>=
+Sets your temperature.=
+
+# Messages
+Temperature of @1 now is @2.=
+Your temperature now is @1.=
