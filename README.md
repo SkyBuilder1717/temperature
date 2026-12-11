@@ -12,7 +12,6 @@ asl97 (CC BY-SA 3.0):
   * default_ice.png (*used as a base for ice armor*)
 
 SkyBuilder1717 (CC BY-SA 3.0):
-  * temperature_freeze.png
-  * temperature_sun_attack.png
   * temperature_\*_ice\*.png (originally by **asl97**: CC BY-SA 3.0)
   * temperature_\*_leather\*.png (originally by **davidthecreator**: CC BY-SA 3.0)
+  * temperature_\*.png (*all the rest of temperature textures*)
