@@ -2,7 +2,7 @@
 
 ## License
 
-davidthecreator (CC BY-SA 3.0):
+davidthecreator (CC BY-SA 3.0): (*used as a base for leather armor*)
   * 3d_armor_boots_wood.png
   * 3d_armor_leggings_wood.png
   * 3d_armor_chestplate_wood.png
